@@ -1,0 +1,40 @@
+name: Informar de un error
+description: Algo no funciona como debería
+labels: [error]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué ha pasado
+      description: Qué hiciste, qué esperabas y qué ocurrió.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abrir el panel…
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Obby
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versión de Windows
+      placeholder: "Windows 11 23H2"
+  - type: dropdown
+    id: proveedor
+    attributes:
+      label: Proveedor
+      options: [Claude Code, Codex CLI]
+  - type: textarea
+    id: extra
+    attributes:
+      label: Más información
+      description: Capturas, número de monitores, escala de pantalla… No pegues correos, tokens ni rutas con tu nombre de usuario.

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Obby - Panel de control</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <h1>Obby</h1>
+    <nav class="tabs">
+      <button data-tab="general" class="on">Ajustes</button>
+      <button data-tab="skins">Skins</button>
+    </nav>
+  </header>
+
+  <div id="tab-general" class="tab">
+
+  <section>
+    <h2>Proveedor</h2>
+    <select id="provider"></select>
+  </section>
+
+  <section id="account">
+    <h2>Cuenta de Claude</h2>
+    <p class="hint">Obby usa la cuenta marcada. Pulsa «Iniciar sesión» y se abrirá el navegador para entrar con tu cuenta de Claude.</p>
+    <div id="profiles" class="cards"></div>
+    <button id="btn-add" class="add">+ Añadir otra cuenta</button>
+    <div id="form-add" class="inline hidden">
+      <label>Nombre de la cuenta <input id="add-name" type="text" placeholder="Por ejemplo: Trabajo"></label>
+      <details>
+        <summary>Opciones avanzadas</summary>
+        <label>Carpeta de configuración (vacío = automática)
+          <span class="row"><input id="add-dir" type="text"><button id="add-browse">Examinar…</button></span>
+        </label>
+      </details>
+      <div class="row buttons"><button id="add-ok" class="primary">Crear e iniciar sesión</button><button id="add-cancel">Cancelar</button></div>
+    </div>
+    <p id="account-msg" class="msg"></p>
+  </section>
+
+  <section>
+    <h2>Carpeta de trabajo</h2>
+    <div class="row">
+      <input id="workdir" type="text">
+      <button id="workdir-browse">Examinar…</button>
+    </div>
+  </section>
+
+  <section id="access">
+    <h2>Carpetas que puede usar Claude</h2>
+    <p class="hint">Claude podrá leer y modificar archivos en la carpeta de trabajo y en estas carpetas (con la cuenta marcada arriba).</p>
+    <div id="access-list" class="folders"></div>
+    <button id="access-add" class="add">+ Añadir carpeta…</button>
+    <p id="access-msg" class="msg"></p>
+  </section>
+
+  <section>
+    <h2>Tiempo máximo por tarea</h2>
+    <div class="row"><input id="timeout" type="number" min="10" max="3600" step="10"> <span>segundos</span></div>
+  </section>
+
+  <section>
+    <h2>Posición</h2>
+    <div id="anchors" class="grid">
+      <button data-a="top-left" title="Arriba izquierda"></button>
+      <button data-a="top-center" title="Arriba centro"></button>
+      <button data-a="top-right" title="Arriba derecha"></button>
+      <button data-a="middle-left" title="Centro izquierda"></button>
+      <button disabled></button>
+      <button data-a="middle-right" title="Centro derecha"></button>
+      <button data-a="bottom-left" title="Abajo izquierda"></button>
+      <button data-a="bottom-center" title="Abajo centro"></button>
+      <button data-a="bottom-right" title="Abajo derecha"></button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tamaño</h2>
+    <div class="row"><input id="scale" type="range" min="1" max="8" step="1"> <span id="scale-label"></span></div>
+  </section>
+
+  <section>
+    <h2>Color</h2>
+    <div class="row hue-row"><span id="hue-swatch" class="swatch" title="Color actual"></span><input id="hue" type="range" min="0" max="360" step="1"> <button id="hue-reset">Restablecer</button></div>
+  </section>
+
+  <section>
+    <label class="check"><input id="autostart" type="checkbox"> Iniciar con Windows</label>
+  </section>
+
+  </div>
+
+  <div id="tab-skins" class="tab hidden">
+    <p class="hint">Haz clic en una skin para usarla como general (cuentas sin skin propia y Codex). Cada cuenta puede tener la suya en Ajustes, en su tarjeta.</p>
+    <div id="skin-grid" class="skin-grid"></div>
+    <p id="skin-msg" class="msg"></p>
+  </div>
+
+  <script src="../common.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

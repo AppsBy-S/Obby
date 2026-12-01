@@ -1,0 +1,40 @@
+# Compila el instalador de Windows al publicar una etiqueta de versión (v0.1.0, v0.2.0…)
+# y lo sube a un borrador de GitHub Release.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+
+      - run: npm ci
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tagName: ${{ github.ref_name }}
+          releaseName: Obby ${{ github.ref_name }}
+          releaseBody: Descarga `Obby_x.y.z_x64-setup.exe` e instálalo. Cambios en CHANGELOG.md.
+          releaseDraft: true
+          prerelease: false

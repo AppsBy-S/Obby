@@ -1,0 +1,50 @@
+# Dependencias de Node
+node_modules/
+npm-debug.log*
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/schemas/
+*.pdb
+
+# Salidas de compilación e instaladores (van en GitHub Releases)
+salida/
+dist/
+*.exe
+*.msi
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS / Linux
+.DS_Store
+*~
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.suo
+*.user
+
+# Entorno y configuración local
+.env
+.env.*
+!.env.example
+*.local
+*.local.json
+.claude/settings.local.json
+
+# Skins personales (créalas fuera del repo o en %APPDATA%\com.obby.desktop\skins\)
+skins-extra/
+skins-privadas/

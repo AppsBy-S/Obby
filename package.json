@@ -1,0 +1,20 @@
+{
+  "name": "obby",
+  "version": "0.1.0",
+  "description": "Obby: asistente flotante en pixel art para Windows que env\u00eda \u00f3rdenes a Claude Code o Codex CLI.",
+  "private": true,
+  "license": "MIT",
+  "author": "Obby contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OBJeto-Project/obby.git"
+  },
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Eventos para las ventanas de Obby",
+  "windows": ["sprite", "popup-*", "panel"],
+  "permissions": ["core:event:default"]
+}

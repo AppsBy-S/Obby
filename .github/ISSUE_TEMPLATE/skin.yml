@@ -1,0 +1,35 @@
+name: Compartir una skin
+description: Comparte una skin hecha por ti para que otros la usen
+labels: [skin]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lee la guía [docs/SKINS.md](../blob/main/docs/SKINS.md). **Solo se aceptan sprites propios o con una licencia que permita compartirlos.** Nada de personajes de videojuegos, series u otras obras con copyright.
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre de la skin
+    validations:
+      required: true
+  - type: textarea
+    id: archivos
+    attributes:
+      label: Archivos
+      description: Arrastra aquí un .zip con la carpeta (skin.json + idle.png, thinking.png, success.png, error.png) y, si puedes, una captura.
+    validations:
+      required: true
+  - type: input
+    id: licencia
+    attributes:
+      label: Licencia del arte
+      placeholder: "Hecho por mí, CC BY 4.0"
+    validations:
+      required: true
+  - type: checkboxes
+    id: derechos
+    attributes:
+      label: Derechos
+      options:
+        - label: El arte es mío o tengo permiso para compartirlo, y no incluye personajes con copyright.
+          required: true

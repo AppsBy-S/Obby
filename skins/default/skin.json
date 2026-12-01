@@ -1,0 +1,28 @@
+{
+  "name": "default",
+  "version": 1,
+  "provider": "claude",
+  "frame_size": 32,
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frames": 4,
+      "fps": 2
+    },
+    "thinking": {
+      "sheet": "thinking.png",
+      "frames": 4,
+      "fps": 4
+    },
+    "success": {
+      "sheet": "success.png",
+      "frames": 4,
+      "fps": 6
+    },
+    "error": {
+      "sheet": "error.png",
+      "frames": 4,
+      "fps": 6
+    }
+  }
+}

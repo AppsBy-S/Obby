@@ -1,0 +1,69 @@
+html { --accent: #f0701e; }
+html, body {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font: 13px "Segoe UI", sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.hidden { display: none !important; }
+
+#cmd {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 10px;
+  background: #1e1e1e;
+  color: #f2f2f2;
+  border: 2px solid var(--accent);
+  border-radius: 0;
+  outline: none;
+  font: inherit;
+  user-select: text;
+  -webkit-user-select: text;
+}
+#cmd::placeholder { color: #9a9a9a; }
+
+/* Bocadillo con cola orientada hacia el muñeco */
+.bubble {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  box-sizing: border-box;
+  max-width: calc(100% - 12px);
+  padding: 8px 12px;
+  background: #fffaf5;
+  color: #1a1a1a;
+  border: 2px solid #f0701e;
+  cursor: default;
+}
+.bubble.error { border-color: #d62b2b; }
+.side-right .bubble { left: 10px; }
+.side-left .bubble { right: 10px; }
+.bubble::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -5px;
+  background: inherit;
+  border: 2px solid;
+  border-color: inherit;
+}
+.side-right .bubble::after {
+  left: -7px;
+  border-right: none;
+  border-top: none;
+  transform: rotate(45deg);
+}
+.side-left .bubble::after {
+  right: -7px;
+  border-left: none;
+  border-bottom: none;
+  transform: rotate(45deg);
+}
