@@ -1,12 +1,12 @@
-# Obby
+﻿# Obby
 
-**English** · [Español](README.md)
+**English** Â· [EspaÃ±ol](README.md)
 
 Obby is a tiny pixel-art buddy that floats on top of your windows on Windows 10/11. Click it, type an instruction in a single line, and it runs in the background with your AI: **Claude Code** (default, using your own account) or **Codex CLI**. Obby only replies **"Hecho"** (done) or **"Error, no se ha podido completar"** (error).
 
 > The user interface is in Spanish.
 
-Example: click Obby → *"add a note to the ideas folder in my Obsidian vault: I want…"* → Enter.
+Example: click Obby â†’ *"add a note to the ideas folder in my Obsidian vault: I wantâ€¦"* â†’ Enter.
 
 ![Obby with the command line and the "Hecho" bubble](docs/img/obby.png)
 
@@ -18,7 +18,7 @@ Example: click Obby → *"add a note to the ideas folder in my Obsidian vault: I
 - 8 anchor positions, drag and drop, multiple monitors and display scaling.
 - Background instructions, queued one at a time, with a configurable timeout.
 - **Multiple Claude accounts** with sign-in from the control panel and a different sprite per account.
-- **Folders Claude can use**: grant access to any folder from the panel; Claude understands approximate names ("the ideas folder" → `04 Ideas`).
+- **Folders Claude can use**: grant access to any folder from the panel; Claude understands approximate names ("the ideas folder" â†’ `04 Ideas`).
 - Custom skins, size and color.
 - Lightweight: low-fps animation that pauses when hidden or in battery saver.
 - **Privacy**: no telemetry, no screenshots, no clipboard access, no global keyboard/mouse hooks, no history, no sounds.
@@ -54,7 +54,7 @@ To uninstall: *Settings > Apps > Obby > Uninstall*. Tick the delete-data box to 
 ## Building from source
 
 ```bash
-git clone https://github.com/OBJeto-Project/obby.git
+git clone https://github.com/AppsBy-S/obby.git
 cd obby
 npm install
 ```
@@ -75,8 +75,8 @@ The first build takes several minutes and needs Internet access (Rust dependenci
 
 ## Usage
 
-1. **Sign in.** Left-click the tray icon to open the panel. Under "Cuenta de Claude", click **"Iniciar sesión"**: your browser opens to sign in to Claude, and the card switches to "Sesión iniciada".
-2. **Grant folder access.** Under "Carpetas que puede usar Claude", click **"+ Añadir carpeta…"** (e.g. your desktop or your Obsidian vault).
+1. **Sign in.** Left-click the tray icon to open the panel. Under "Cuenta de Claude", click **"Iniciar sesiÃ³n"**: your browser opens to sign in to Claude, and the card switches to "SesiÃ³n iniciada".
+2. **Grant folder access.** Under "Carpetas que puede usar Claude", click **"+ AÃ±adir carpetaâ€¦"** (e.g. your desktop or your Obsidian vault).
 3. **Give instructions.** Click Obby, type, press **Enter**. **Escape** or clicking elsewhere closes the line. While working, Obby shows a "thinking" animation; you can keep sending instructions, which run one at a time.
 
 Settings are saved instantly to `%APPDATA%\com.obby.desktop\settings.json`.
@@ -94,20 +94,20 @@ With Codex, Obby runs `codex exec --skip-git-repo-check -` and respects Codex's 
 
 ## Skins
 
-Obby ships with a single original skin. Create your own (a folder with `skin.json` and four PNG strips) and install it from the **Skins** tab ("Añadir skin…"), where you also see every skin animated, pick the general one with a click and delete skins with ✕. Each account can have its own sprite.
+Obby ships with a single original skin. Create your own (a folder with `skin.json` and four PNG strips) and install it from the **Skins** tab ("AÃ±adir skinâ€¦"), where you also see every skin animated, pick the general one with a click and delete skins with âœ•. Each account can have its own sprite.
 
-👉 Full guide (Spanish): **[docs/SKINS.md](docs/SKINS.md)**: format, sprite sheets, the `tools/` scripts, and copyright.
+ðŸ‘‰ Full guide (Spanish): **[docs/SKINS.md](docs/SKINS.md)**: format, sprite sheets, the `tools/` scripts, and copyright.
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---|---|
-| Always "Error" | Open the panel: the account card must say "Sesión iniciada". If it says Claude Code isn't installed, install it (see Requirements). |
+| Always "Error" | Open the panel: the account card must say "SesiÃ³n iniciada". If it says Claude Code isn't installed, install it (see Requirements). |
 | "Error" when creating or editing files | The folder isn't allowed: add it under "Carpetas que puede usar Claude". |
 | "Error" on long tasks | Increase the timeout in the panel. |
 | "Hecho" but the file is nowhere to be found | Search your user folder for the file name. Name the folder in your instruction, or add it to the allowed folders. |
 | No tray icon | Click the `^` arrow next to the clock. |
-| Obby is hidden | Tray menu > "Mostrar u ocultar muñeco". |
+| Obby is hidden | Tray menu > "Mostrar u ocultar muÃ±eco". |
 | SmartScreen blocks the installer | "More info" > "Run anyway". |
 | The first build is very slow | That's normal; later builds are much faster. |
 

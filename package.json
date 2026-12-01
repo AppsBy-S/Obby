@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "obby",
   "version": "0.1.0",
   "description": "Obby: asistente flotante en pixel art para Windows que env\u00eda \u00f3rdenes a Claude Code o Codex CLI.",
@@ -7,7 +7,7 @@
   "author": "Obby contributors",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OBJeto-Project/obby.git"
+    "url": "https://github.com/AppsBy-S/obby.git"
   },
   "scripts": {
     "tauri": "tauri",

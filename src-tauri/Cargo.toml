@@ -1,10 +1,10 @@
-[package]
+﻿[package]
 name = "obby"
 version = "0.1.0"
-description = "Obby: asistente flotante en pixel art para Windows que envía órdenes a Claude Code o Codex CLI"
+description = "Obby: asistente flotante en pixel art para Windows que envÃ­a Ã³rdenes a Claude Code o Codex CLI"
 authors = ["Obby contributors"]
 license = "MIT"
-repository = "https://github.com/OBJeto-Project/obby"
+repository = "https://github.com/AppsBy-S/obby"
 edition = "2021"
 
 [build-dependencies]
